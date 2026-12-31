@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Release qualified unstable, testing and stable source from their matching branches; preserve existing version tags.
+- Publish the library specification; the public API is unchanged.
+
 ## 0.1.0
 
 - The repository, holding titles, parts and versions from folder and file names, `compareLoose`, and version detection from a game's files.
